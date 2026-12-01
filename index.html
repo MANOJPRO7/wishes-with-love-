@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy Birthday, My Love 💖</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Poppins:wght@300;400&display=swap">
+<style>
+:root{
+  --bg1:#fff1f3;--bg2:#ffd9e2;--ink:#4a1f33;--soft:#8a4a62;--card:rgba(255,255,255,.7);--line:rgba(190,70,110,.25);--accent:#d6336c;--gold:#b8860b;
+  color-scheme:light;box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg1:#1d0f1f;--bg2:#3a1630;--ink:#ffe8ef;--soft:#e7b3c6;--card:rgba(255,255,255,.07);--line:rgba(255,160,190,.25);--accent:#ff6b9a;--gold:#f5c76b;color-scheme:dark}}
+:root[data-theme="dark"]{--bg1:#1d0f1f;--bg2:#3a1630;--ink:#ffe8ef;--soft:#e7b3c6;--card:rgba(255,255,255,.07);--line:rgba(255,160,190,.25);--accent:#ff6b9a;--gold:#f5c76b;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:linear-gradient(160deg,var(--bg1),var(--bg2));color:var(--ink);font-family:'Poppins',system-ui,sans-serif;font-weight:300;line-height:1.8;overflow-x:hidden}
+#hearts{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.h{position:absolute;bottom:-40px;opacity:0;animation:rise linear infinite}
+@keyframes rise{0%{transform:translateY(0) rotate(0);opacity:0}10%{opacity:.7}100%{transform:translateY(-110vh) rotate(40deg);opacity:0}}
+section{position:relative;z-index:1;max-width:560px;margin:0 auto;padding:64px 24px}
+.script{font-family:'Great Vibes',cursive,serif;color:var(--accent)}
+h1.script{font-size:clamp(3.2rem,16vw,5rem);line-height:1.05;margin:.2em 0}
+h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:1.9rem;text-align:center;margin:0 0 28px}
+h2::after{content:"♥";display:block;color:var(--accent);font-size:.9rem;margin-top:6px}
+.center{text-align:center}
+.eyebrow{letter-spacing:.35em;text-transform:uppercase;font-size:.72rem;color:var(--soft)}
+#gate{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;text-align:center;padding:24px;background:linear-gradient(160deg,var(--bg1),var(--bg2));transition:opacity .9s,visibility .9s}
+#gate.gone{opacity:0;visibility:hidden}
+.env{font-size:5rem;animation:beat 1.6s ease-in-out infinite}
+@keyframes beat{0%,100%{transform:scale(1)}50%{transform:scale(1.14)}}
+button{font:inherit;cursor:pointer;border:0;border-radius:999px;padding:14px 34px;color:#fff;background:linear-gradient(135deg,#ff6b9a,#d6336c);box-shadow:0 10px 30px rgba(214,51,108,.35);letter-spacing:.08em}
+button:active{transform:scale(.96)}
+.hero{min-height:92vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.hero p{max-width:380px;color:var(--soft);font-family:'Cormorant Garamond',Georgia,serif;font-size:1.3rem;font-style:italic}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px 24px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.letter p{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.28rem;line-height:1.85;margin:0 0 1em}
+.sign{text-align:right;font-size:2rem;margin:0}
+.grid{display:grid;gap:14px}
+.promise{display:flex;gap:16px;align-items:flex-start}
+.promise b{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.25rem;font-weight:600;display:block;color:var(--gold)}
+.promise span.i{font-size:1.8rem;line-height:1.2}
+.rv{opacity:0;transform:translateY(28px);transition:opacity 1s,transform 1s}
+.rv.in{opacity:1;transform:none}
+.wish{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.5rem;font-style:italic}
+#big{font-size:3.4rem;background:none;box-shadow:none;padding:6px;animation:beat 1.4s infinite}
+footer{padding:20px 24px 60px;text-align:center;color:var(--soft);font-size:.8rem;position:relative;z-index:1}
+</style>
+</head>
+<body>
+<div id="hearts"></div>
+
+<div id="gate">
+  <div class="env">💌</div>
+  <div class="script" style="font-size:2.6rem">Someone has a surprise for you…</div>
+  <div class="eyebrow">made with all my heart</div>
+  <button id="open">Open ♥</button>
+</div>
+
+<main>
+<section class="hero">
+  <div class="eyebrow rv">Today the world got brighter</div>
+  <h1 class="script rv">Happy Birthday,<br>My Love</h1>
+  <p class="rv">Today is the day the universe gave me my favourite person.</p>
+</section>
+
+<section class="letter rv">
+  <h2>A letter for you</h2>
+  <div class="card">
+    <p>My dearest,</p>
+    <p>I won’t pretend to be a perfect man or a great poet. I’m just a boy who is still learning, still building, still dreaming. But there is one thing I am completely sure of: my love for you is real.</p><p>Before you, I thought happiness was something I had to chase. Then you came, and I understood it was simply sitting beside you, talking about nothing at all.</p>
+    <p>I don’t have everything yet. What I have is an honest heart, hands that are willing to work, and a promise that you will never have to wonder whether you are loved.</p>
+    <p>I’m not perfect, and I know it. But you make me want to grow, to try harder, and to become a man worthy of you. Of everything I hope to be in this life, the one thing I want most is to be the man who gets to love you for a lifetime.</p><p>Happy birthday, my love.</p>
+    <p class="sign script">Yours, always ♥</p>
+  </div>
+</section>
+
+<section>
+  <h2 class="rv">My promises to you</h2>
+  <div class="grid">
+    <div class="card promise rv"><span class="i">🌅</span><div><b>I will build our future</b>I’m working hard, learning every day, and dreaming big, because you deserve a life full of comfort, joy and security.</div></div>
+    <div class="card promise rv"><span class="i">🤝</span><div><b>I will stand by you</b>In your happiest days and your hardest ones, my hand will always be in yours.</div></div>
+    <div class="card promise rv"><span class="i">🌙</span><div><b>I will keep choosing you</b>Not just today. Every day, in every season, in every version of our story.</div></div>
+    <div class="card promise rv"><span class="i">✨</span><div><b>I will make you proud</b>My expectations of myself are high, because the girl I love deserves nothing less than my very best.</div></div>
+  </div>
+</section>
+
+<section class="center">
+  <h2 class="rv">Reasons I love you</h2>
+  <div class="grid">
+    <div class="card rv">The way your eyes light up when you’re happy</div>
+    <div class="card rv">How you make me feel like I can do anything</div>
+    <div class="card rv">Your kindness, even when no one is watching</div>
+    <div class="card rv">Because with you, everything just feels right</div>
+  </div>
+</section>
+
+<section class="center">
+  <div class="eyebrow rv">My birthday wish for you</div>
+  <p class="wish rv">May every dream you hold in your heart find its way to you this year, and may I be right beside you when it does.</p>
+  <h1 class="script rv" style="font-size:3rem">I love you, forever.</h1>
+  <p class="rv"><button id="big" aria-label="Send love">💖</button></p>
+  <p class="rv" style="color:var(--soft)">Tap the heart ♥</p>
+</section>
+</main>
+<footer>Made with love, just for you.</footer>
+
+<script>
+(function(){
+  var layer=document.getElementById('hearts');
+  var set=['💖','💗','💕','🌸','✨','💝'];
+  function heart(burst){
+    var e=document.createElement('span');e.className='h';
+    e.textContent=set[Math.floor(Math.random()*set.length)];
+    e.style.left=Math.random()*100+'vw';
+    e.style.fontSize=(14+Math.random()*22)+'px';
+    var d=burst?4+Math.random()*3:9+Math.random()*9;
+    e.style.animationDuration=d+'s';
+    e.style.animationIterationCount='1';
+    layer.appendChild(e);
+    setTimeout(function(){e.remove()},d*1000+200);
+  }
+  setInterval(function(){heart(false)},1100);
+  var gate=document.getElementById('gate');
+  document.getElementById('open').onclick=function(){
+    gate.classList.add('gone');
+    for(var i=0;i<26;i++)setTimeout(function(){heart(true)},i*90);
+  };
+  document.getElementById('big').onclick=function(){
+    for(var i=0;i<40;i++)setTimeout(function(){heart(true)},i*60);
+  };
+  var els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(en){
+      en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}});
+    },{threshold:.15});
+    els.forEach(function(el){io.observe(el)});
+  }else{els.forEach(function(el){el.classList.add('in')})}
+})();
+</script>
+</body>
+</html>
